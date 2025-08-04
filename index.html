@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      html,
+      body {
+        height: 100vh;
+        overflow: hidden;
+        font-family: sans-serif;
+        background: linear-gradient(to bottom, lightblue, white);
+      }
+
+      #title {
+        color: rgb(30, 75, 50);
+        font-size: 15vh;
+        text-align: center;
+        margin-top: 5vh;
+      }
+
+      #subtitle {
+        color: rgb(30, 125, 50);
+        font-size: 7vh;
+        text-align: center;
+        margin-top: -3vh;
+        margin-bottom: 10vh;
+      }
+
+      button {
+        padding: 3vh 7.5vh;
+        background-color: green;
+        color: white;
+        border: none;
+        border-radius: 5px;
+        font-size: 3vh;
+        cursor: pointer;
+        display: block;
+        margin: 0 auto 7.5vh;
+      }
+
+      #contact {
+        margin-bottom: 0;
+      }
+
+      #cc {
+        position: absolute;
+        bottom: 1vh;
+        width: 100%;
+        text-align: center;
+        font-size: 2vh;
+        color: black;
+      }
+    </style>
+  </head>
+  <body>
+    <h1 id="title">Lawn & Order</h1>
+    <h1 id="subtitle">Your Grass Looks Greener With Us</h1>
+    <button id="about" onclick="window.location.href='about.html'">
+      About Us
+    </button>
+    <button id="services" onclick="window.location.href='services.html'">
+      Our Services
+    </button>
+    <button id="contact">Contact Us</button>
+    <small id="cc">© 2025 <b>Lawn & Order™</b></small>
+  </body>
+</html>
